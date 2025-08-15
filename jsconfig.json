@@ -1,7 +1,14 @@
 {
   "compilerOptions": {
+    "baseUrl": "src",
     "paths": {
-      "@/*": ["./src/*"]
+      "@admin/*": ["app/admin/*"],
+      "@student/*": ["app/student/*"],
+      "@teacher/*": ["app/teacher/*"],
+      "@lib/*": ["lib/*"],
+      "@admin_asset/*": ["admin_asset/*"],
+      "@student_asset/*": ["student_asset/*"],
+      "@teacher_components/*": ["teacher_components/*"]
     }
   }
 }

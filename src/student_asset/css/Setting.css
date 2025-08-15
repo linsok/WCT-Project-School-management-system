@@ -1,0 +1,95 @@
+.main {
+  margin-left: 250px; /* same sidebar fix */
+  padding: 40px;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 35px;
+  color: #333;
+}
+
+.setting-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+}
+
+.setting-box {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  margin-top: 90px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 400px;
+  max-width: 100%;
+}
+
+.setting-box h2 {
+  margin-bottom: 20px;
+  font-size: 1.4em;
+  color: #007bff;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.setting-item {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 1em;
+  color: #333;
+  cursor: pointer;
+  text-align: center;
+
+}
+
+.setting-item:last-child {
+  border-bottom: none;
+}
+
+.setting-item:hover {
+  background-color: #f0f4ff;
+}
+
+.setting-item.logout a {
+  color: #7e2f2d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.setting-item.logout a:hover {
+  text-decoration: underline;
+}
+.setting-form {
+  margin: 10px 0 20px 20px;
+  padding-left: 10px;
+}
+
+.setting-form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.setting-form input[type="text"],
+.setting-form input[type="email"],
+.setting-form input[type="password"],
+.setting-form input[type="tel"] {
+  width: 300px;
+  padding: 5px;
+  margin-top: 3px;
+}
+
+.setting-form .error {
+  color: red;
+  font-weight: bold;
+}
+
+.setting-form button {
+  padding: 6px 12px;
+  margin-top: 5px;
+}

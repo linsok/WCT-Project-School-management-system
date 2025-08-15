@@ -1,0 +1,61 @@
+
+    .main {
+      margin-left: 220px;
+      padding: 30px;
+    }
+    .main h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    .search-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .search-box input {
+      flex: 1;
+      min-width: 180px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .student-table {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #f0f0f0;
+    }
+    
+    .plus-button {
+          position: fixed;
+          bottom: 60px;
+          right: 20px;
+          background-color: #851616;
+          color: white;
+          border-radius: 50%;
+          width: 50px;
+          height: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 24px;
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+          transition: background-color 0.3s ease;
+        }
+        .plus-button:hover {
+          background-color: #da3e3e;
+        }

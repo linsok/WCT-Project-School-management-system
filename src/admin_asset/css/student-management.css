@@ -1,0 +1,171 @@
+.main {
+      margin-left: 220px;
+      padding: 30px;
+    }
+    .main h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    .form-section {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .form-section h2 {
+      margin-bottom: 15px;
+    }
+    .form-section form input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .form-section button {
+      background-color: #8B0000;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    .form-section button:hover {
+      background-color: #a30000;
+    }
+    .table-section {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .table-section h2 {
+      margin-bottom: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table th, table td {
+      text-align: left;
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    table th {
+      background-color: #f0f0f0;
+    }
+    table button {
+      padding: 5px 10px;
+      background-color: #dc3545;
+      border: none;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    table button:hover {
+      background-color: #c82333;
+    }
+
+    form input,
+form select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: #2c3e50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #1a242f;
+}
+
+.table-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.table-section th,
+.table-section td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.table-section th {
+  background-color: #8B0000;
+  color: white;
+}
+
+.table-section td {
+  background-color: #f9f9f9;
+}
+
+select {
+  background-color: white;
+}
+
+.table-section {
+  margin-bottom: 300px; /* Or adjust to your desired space */
+}
+
+
+/* Filter Section */
+.filter-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 12px 15px;
+  background-color: #f1f1f1;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.filter-section h2 {
+  width: 100%;
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.filter-section input,
+.filter-section select {
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  min-width: 150px;
+  transition: all 0.2s ease-in-out;
+}
+
+.filter-section input:focus,
+.filter-section select:focus {
+  outline: none;
+  border-color: #0070f3;
+  box-shadow: 0 0 5px rgba(0,112,243,0.3);
+}
+
+.filter-section select {
+  cursor: pointer;
+  background-color: #fff;
+}
+
+/* Optional: add hover effect for select */
+.filter-section select:hover {
+  border-color: #0070f3;
+}

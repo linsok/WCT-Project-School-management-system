@@ -1,0 +1,111 @@
+.calendar-container {
+  margin-top: 30px;
+  max-width: 500px;
+}
+
+.calendar {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #40c999;
+  color: white;
+  padding: 10px;
+}
+
+.calendar-header h2 {
+  margin: 0;
+  font-size: 1.3em;
+}
+
+.calendar-header button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+
+.calendar-weekdays,
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.calendar-weekdays div {
+  background-color: #f0f0f0;
+  padding: 8px 0;
+  font-size: 1em;
+  text-align: center;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+}
+
+.calendar-days div {
+  padding: 15px 0;
+  font-size: 1em;
+  text-align: center;
+  border: 1px solid #eee;
+}
+
+.calendar-days div.today {
+  background-color: #a32626;
+  color: white;
+  font-weight: bold;
+}
+
+
+.calendar-days div.empty {
+  background: transparent;
+  border: none;
+}
+
+.schedule-container {
+  margin-top: 30px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 600px;
+}
+
+.schedule-container h2 {
+  margin-bottom: 15px;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.schedule-table th,
+.schedule-table td {
+  border: 1px solid #eee;
+  padding: 10px;
+  text-align: left;
+}
+
+.schedule-table th {
+  background-color: #a32626;
+  color: white;
+}
+
+.schedule-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.calendar-day.today {
+  background-color: #4caf50;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+}

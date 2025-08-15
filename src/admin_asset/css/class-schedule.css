@@ -1,0 +1,156 @@
+  .main {
+      margin-left: 220px;
+      padding: 30px;
+    }
+    .main h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    .form-section {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .form-section h2 {
+      margin-bottom: 15px;
+    }
+    .form-section form input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .form-section button {
+      background-color: #8B0000;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    .form-section button:hover {
+      background-color: #a30000;
+    }
+    .table-section {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .table-section h2 {
+      margin-bottom: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table th, table td {
+      text-align: left;
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    table th {
+      background-color: #f0f0f0;
+    }
+    table button {
+      padding: 5px 10px;
+      background-color: #dc3545;
+      border: none;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    table button:hover {
+      background-color: #c82333;
+    }
+    /* Style for select boxes (Department, Generation, Academic Year) */
+form select#department,
+form select#generation,
+form select#academicYear {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  font-size: 16px;
+  color: #333;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  appearance: none;
+  cursor: pointer;
+}
+
+/* Focus effect */
+form select#department:focus,
+form select#generation:focus,
+form select#academicYear:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+/* Placeholder-like effect for default option */
+form select option[value=""] {
+  color: #aaa;
+}
+
+/* Add more space at the bottom of the main content */
+.main {
+  padding-bottom: 500px; /* Increase value if you want more space */
+}
+
+
+/* Filter Section Styling */
+.filter-section {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filter-section h3 {
+  margin: 0 10px 0 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.filter-section select,
+.filter-section input[type="text"] {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.filter-section select:focus,
+.filter-section input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+.filter-section input[type="text"] {
+  width: 200px;
+}
+
+@media (max-width: 600px) {
+  .filter-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filter-section input[type="text"] {
+    width: 100%;
+  }
+}

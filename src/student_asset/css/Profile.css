@@ -1,0 +1,98 @@
+/* Layout Base */
+.main {
+  margin-left: 250px; /* Matches sidebar width */
+  padding: 40px 60px;
+  box-sizing: border-box;
+  background-color: #f9fafc;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  margin-bottom: 40px;
+  font-size: 40px;
+  color: #2c2f32;
+  font-weight: 600;
+}
+
+/* Profile Container */
+.profile-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+/* Left Side (Photo Section) */
+.profile-left {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.photo-box {
+  background-color: #ffffff;
+  padding: 25px 20px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.student-photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 3px solid #e6e6e6;
+}
+
+#photoInput {
+  margin-top: 12px;
+}
+
+.student-id {
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Right Side (Info Section) */
+.profile-right {
+  flex: 2;
+  min-width: 500px;
+}
+
+.profile-box {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  max-width: 800px;
+}
+
+.profile-box h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #0056b3;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Info Styling */
+.profile-info div {
+  margin-bottom: 14px;
+  font-size: 1.05rem;
+  color: #2e2e2e;
+  display: flex;
+}
+
+.profile-info span {
+  display: inline-block;
+  width: 180px;
+  font-weight: 600;
+  color: #555;
+}

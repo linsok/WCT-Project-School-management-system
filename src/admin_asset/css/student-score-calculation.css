@@ -1,0 +1,112 @@
+
+   /* Main content */
+    .main {
+      margin-left: 250px;
+      padding: 30px 40px;
+      flex-grow: 1;
+      min-height: 100vh;
+    }
+    .main h1 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    /* Form section */
+    .form-section {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+      max-width: 700px;
+      margin-bottom: 40px;
+    }
+    .form-section h2 {
+      margin-bottom: 20px;
+      color: #444;
+      font-weight: 600;
+      font-size: 22px;
+    }
+    .form-section form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .form-section select,
+    .form-section input {
+      flex: 1 1 180px;
+      padding: 10px 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+      transition: border-color 0.3s ease;
+    }
+    .form-section select:focus,
+    .form-section input:focus {
+      border-color: #8B0000;
+    }
+    .form-section button {
+      flex: 1 1 100%;
+      background-color: #8B0000;
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      padding: 12px 0;
+      cursor: pointer;
+      font-weight: 600;
+      margin-top: 10px;
+      transition: background-color 0.3s ease;
+    }
+    .form-section button:hover {
+      background-color: #c55d75;
+    }
+
+    /* Table section */
+    .table-section {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+      max-width: 1000px;
+      overflow-x: auto;
+    }
+    .table-section h2 {
+      margin-bottom: 20px;
+      color: #8B0000;
+      font-weight: 600;
+      font-size: 22px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      min-width: 900px;
+    }
+    thead {
+      background-color: #8B0000;
+      color: white;
+    }
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    tbody tr:hover {
+      background-color: #f1f9f1;
+    }
+    @media (max-width: 900px) {
+      .form-section form {
+        flex-direction: column;
+      }
+      .form-section select,
+      .form-section input,
+      .form-section button {
+        flex: 1 1 100%;
+      }
+      .main {
+        padding: 20px;
+      }
+    }
+ 

@@ -1,0 +1,118 @@
+
+    .main {
+  max-width: calc(100vw - 230px); /* max width is viewport minus sidebar */
+    margin-left: 230px;              /* offset for sidebar */
+    padding: 20px 29px 20px 29px;   /* 29px left/right padding for gap */
+    box-sizing: border-box;
+    }
+
+    .main h1 {
+      margin-top: 35px;
+      color: #212421;
+      margin-bottom: 29px;
+      font-size: 35px;
+    }
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 35px;
+      margin-left: 30px;
+      margin-right: 30px;
+
+      padding: 0 29px;     /* <-- This makes left/right padding match the gap */
+      box-sizing: border-box;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s;
+      color: #5e605e;
+      height: 160px;
+
+    }
+    .card:hover {
+      background-color: #eeadad;
+      cursor: pointer;
+    }
+    .card i {
+      font-size: 38px;
+      margin-top: 15px;
+      margin-bottom: 15px;
+      color: #851616;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+      font-size: 25px;
+    }
+
+
+.dashboard-bottom {
+  display: flex;
+  gap: 20px; /* space between calendar and schedule */
+  margin-top: 30px;
+  flex-wrap: wrap; /* wrap on small screens */
+}
+
+.calendar-container, .schedule-container {
+  flex: 1 1 350px; /* each takes up to 350px width, shrinks if needed */
+  max-width: 400px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+/* Make calendar width inside container full */
+.calendar {
+  max-width: 100%;
+}
+
+.today-schedule h2{
+  font-size: 30px;
+  color: #656c65;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+/* Optional smaller font and padding for schedule table */
+.schedule-container h2 {
+  font-size: 1.3em;
+  margin-bottom: 20px;
+  color: #212421;
+}
+
+.schedule-table th{
+  background-color: #ffffff;
+}
+.schedule-table td {
+  padding: 6px 8px;
+  font-size: 1.3em;
+  color: rgb(49, 47, 47);
+}
+
+.schedule-table tr:nth-child(even) {
+  background-color: #070606;
+}
+
+
+.today-schedule-box {
+  flex: 0 0 50%;
+  max-width: 50%;
+  background-color: #fff;
+  padding: 20px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-top: 30px;
+   min-height: 320px;
+}
+
+
+.today-schedule h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 30px;
+  margin-top: 15px;
+}
